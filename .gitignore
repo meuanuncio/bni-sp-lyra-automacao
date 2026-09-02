@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+
+# Segredos e credenciais — NUNCA versionar
+.env
+.env.local
+credentials.json/*.json
+
+# Dados pessoais / gerados em tempo de execução (listas de presença, QR de pagamento)
+*.xlsx
+qrcode_pagamento*.png
+
+# Diversos
+*.log
+.DS_Store

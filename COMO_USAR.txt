@@ -1,0 +1,129 @@
+══════════════════════════════════════════════════════════════
+       BNI SP Lyra — Automação de E-mails · Guia de Uso
+══════════════════════════════════════════════════════════════
+
+── CONFIGURAÇÃO INICIAL (fazer apenas uma vez) ───────────────
+── (guia completo e genérico para qualquer coordenador: SETUP.md) ──
+
+1. Instalar dependências:
+   cd bni-emails
+   npm install
+
+2. Criar o arquivo .env (copie de .env.example e preencha):
+   copy .env.example .env
+   → Preencha SHEET_ID, EMAIL_FROM/EMAIL_CC, RESEND_API_KEY (ou SMTP_*)
+     e as variáveis EVOLUTION_* do WhatsApp. Detalhes em SETUP.md.
+
+3. Configurar acesso ao Google Sheets:
+
+   a) Acesse https://console.cloud.google.com
+   b) Crie um projeto (ex: "BNI Lyra")
+   c) Ative a API "Google Sheets API"
+   d) Vá em IAM → Contas de Serviço → Criar conta de serviço
+   e) Baixe a chave JSON e salve dentro da pasta:
+      credentials.json/  (qualquer nome de arquivo, ex: minha-chave.json)
+      → ver credentials.json/README.md
+   f) Copie o e-mail da conta de serviço (ex: bni@projeto.iam...)
+   g) Na planilha do Google Sheets, clique em "Compartilhar"
+      e adicione esse e-mail com permissão "Visualizador"
+
+
+── REGRA DE OURO ANTES DE QUALQUER ENVIO ────────────────────
+
+  SEMPRE faça a checagem com --preview antes de enviar de verdade:
+    node bni.js --aba="238 - 17-06" --etapa=pre --preview
+
+  O --preview (ou --dry-run) mostra os destinatários e o template
+  SEM enviar nada. Só remova o --preview após conferir tudo.
+
+  Após remover o --preview, o sistema pedirá confirmação:
+    Digite "sim" para confirmar o envio:
+  Digite exatamente "sim" para prosseguir. Qualquer outra resposta cancela.
+
+
+── ROTEIRO DE TODA QUARTA-FEIRA ──────────────────────────────
+
+Abra o Terminal/PowerShell e entre na pasta:
+  cd C:\Users\Helder\bni-emails
+
+Ver nome da aba ativa (copie da planilha ou liste aqui):
+  node bni.js --listar-abas
+
+────────────────────────────────────────────────────────────
+  REUNIÃO ONLINE
+────────────────────────────────────────────────────────────
+
+  PRÉ (véspera) — envia para todos os convidados:
+    node bni.js --aba="226 - 25-03" --etapa=pre
+
+  PÓS — E-mail Unificado (Agradecimento + Link Permanente de Conexões + NPS):
+    node bni.js --aba="226 - 25-03" --etapa=agradecimento --canal=email
+
+  PÓS — WhatsApp (Com Variações Alternadas A/B + Delay 30s):
+    node bni.js --aba="226 - 25-03" --etapa=agradecimento --canal=whatsapp --delay=30 --notificar-admin=11999999999
+
+────────────────────────────────────────────────────────────
+  REUNIÃO PRESENCIAL
+────────────────────────────────────────────────────────────
+
+  PRÉ (véspera) — divide automaticamente por coluna "Pago":
+    node bni.js --aba="227 - 01-04" --etapa=pre --link-pagamento=https://...
+
+    → Quem tem Pago=sim  → recebe e-mail SEM link de pagamento
+    → Quem tem Pago=não  → recebe e-mail COM link de pagamento
+
+  PÓS — Agradecimento (marque Presença=sim na planilha antes):
+    node bni.js --aba="227 - 01-04" --etapa=agradecimento
+
+    (Presencial não envia e-mail de Conexões — lista impressa)
+
+
+── DICAS & ESTRATÉGIAS ANTI-BLOQUEIO ─────────────────────────
+
+• O nome da aba está visível na própria planilha (ex: "226 - 25-03")
+• O link de membros com telefone é gerado a cada reunião no Sheets
+• Depois de cada reunião, marque na coluna "Presença" = sim
+  antes de rodar agradecimento e conexoes
+• A coluna "Tipo" (online/presencial) é detectada automaticamente
+• EXTRAÇÃO DE TELEFONES NO EXCEL:
+  - O relatório do BNI possui a coluna "Telefone" (fixo) e "Celular".
+  - Se a coluna Telefone contiver fixo ou número incomum, verificar SEMPRE a coluna Celular
+    para capturar o número do WhatsApp de 9 dígitos. Priorizar celulares em relação a fixos.
+
+• ESTRATÉGIA ANTI-BLOQUEIO DO WHATSAPP (PRÉ & PÓS-REUNIÃO):
+  - No Pré e Pós-Reunião, o WhatsApp envia uma mensagem curta e objetiva SEM links externos
+    em massa, perguntando se o convidado recebeu as informações por e-mail ou se prefere
+    receber por aqui.
+  - Objetivo: Estimular respostas ativas dos convidados. O engajamento legítimo eleva a reputação
+    do número (instância `helder_v3`) nos algoritmos do WhatsApp e zera o risco de bloqueio.
+  - Intervalo de Envio: Use por padrão 30 segundos entre cada mensagem (`--delay=30`).
+  - Notificação de Admin: Use `--notificar-admin=11999999999` para receber a URL do
+    formulário NPS no seu WhatsApp assim que o lote for concluído.
+
+• ENVIO NO GRUPO OFICIAL DO WHATSAPP (BNI Lyra):
+  - Após os disparos individuais, enviar no grupo "BNI Lyra":
+    1. O PDF da Lista de Convidados (`Convidados BNI Lyra - <ABA>.pdf` no Google Drive).
+    2. A Lista Detalhada agrupada por Anfitrião (com ranking 🥇, 🥈, 🥉, 🏅).
+  - REGRA DE NOMENCLATURA: Convidados sem anfitrião / cadastros diretos devem ser
+    denominados como `Observador / Membro BNI` (nunca "Sem Anfitrião" ou "?").
+
+• PARÂMETROS E FLAGS ADICIONAIS:
+  - --canal=email | whatsapp | ambos (define por onde disparar; padrão: ambos)
+  - --delay=N (tempo em segundos entre mensagens; recomendado: 30 segundos)
+  - --notificar-admin=NUMERO (envia o link do Forms para seu WhatsApp ao final)
+  - --apenas="Nome1,Nome2" (filtra disparos para convidados específicos)
+
+
+── ARQUIVOS DO PROJETO ───────────────────────────────────────
+
+  bni.js              → script principal (ponto de entrada CLI)
+  src/templates.js    → templates de e-mail (HTML) e WhatsApp (curto/interativo)
+  src/sheets.js       → leitura/integração com o Google Sheets API
+  src/sender.js       → envio de e-mails via Resend API ou SMTP (EMAIL_PROVIDER)
+  src/whatsapp.js     → envio via Evolution API (com suporte SSL/custom CA)
+  src/normalize.js    → normalização de e-mails e fones (com DDI 55 automático)
+  .env                → suas chaves de API (NUNCA commitar — veja .env.example)
+  credentials.json/   → sua chave Google (NUNCA commitar — veja o README da pasta)
+  SETUP.md            → guia de instalação para outros coordenadores/capítulos
+
+══════════════════════════════════════════════════════════════

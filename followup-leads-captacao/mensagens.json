@@ -1,0 +1,45 @@
+{
+  "descricao": "Template de follow-up (3 mensagens) para leads novos da campanha de captação BNI Lyra. Ver README.md nesta pasta.",
+  "instancia_evolution": "helder_v3",
+  "intervalo_segundos": [4, 5],
+  "placeholders": {
+    "nome": "primeiro nome do lead",
+    "area": "área de atuação do lead, em minúsculas, encaixada na frase"
+  },
+  "msg1_saudacao_intro": [
+    "{nome}, boa noite! 👋\nAqui é o Helder, do time de anfitriões do grupo de network entre empresários.",
+    "Boa noite, {nome}! 👋\nAqui quem fala é o Helder, do time de anfitriões do nosso grupo de network entre empresários.",
+    "Oi {nome}, boa noite! 👋\nSou o Helder, do time de anfitriões do grupo de network entre empresários.",
+    "{nome}, boa noite! 👋\nMe chamo Helder, faço parte do time de anfitriões do nosso grupo de network entre empresários.",
+    "Boa noite {nome}! 👋\nAqui é o Helder, do time de anfitriões do nosso grupo de network entre empresários.",
+    "{nome}, tudo bem? Boa noite! 👋\nSou o Helder, do time de anfitriões do grupo de network entre empresários.",
+    "Oi, boa noite {nome}! 👋\nAqui é o Helder, do time de anfitriões do nosso grupo de network entre empresários.",
+    "{nome}, boa noite! 👋\nAqui é o Helder, faço parte do time de anfitriões do grupo de network entre empresários.",
+    "Boa noite, {nome}! 👋\nMe chamo Helder, sou do time de anfitriões do grupo de network entre empresários.",
+    "{nome}, boa noite! 👋\nSou o Helder, do time de anfitriões do nosso grupo de network entre empresários."
+  ],
+  "msg2_confirmacao_contato": [
+    "Recebi seu contato com intenção de conhecer uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Vi aqui que você demonstrou interesse em conhecer uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Recebi seu interesse em participar de uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Peguei seu contato — você se interessou em conhecer uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Recebi por aqui seu contato, com interesse em conhecer uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Vi que você preencheu o formulário com interesse em conhecer uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Recebi seu contato e vi que você tem interesse em conhecer uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Chegou aqui seu contato, com interesse em conhecer uma reunião do nosso grupo de network entre empresários. 🤝",
+    "Recebi seu contato — você quer conhecer uma reunião do nosso grupo de network entre empresários, certo? 🤝",
+    "Vi seu interesse em conhecer uma reunião do nosso grupo de network entre empresários. 🤝"
+  ],
+  "msg3_qualificacao_area": [
+    "Vi que você trabalha com {area}\n\nPode me contar que tipo de clientes geralmente são bons pra você? (seu perfil ideal de clientes)\n\nE também quais são os profissionais parceiros com quem você costuma fazer boas conexões e parcerias? 🔗",
+    "Vi que sua área é {area}\n\nMe conta, que tipo de cliente costuma ser bom pra você? (seu perfil ideal de cliente)\n\nE quais profissionais parceiros costumam gerar boas conexões e parcerias com você? 🔗",
+    "Notei que você atua com {area}\n\nPode me contar qual tipo de cliente costuma ser bom pra você? (seu perfil ideal)\n\nE também quais profissionais parceiros costumam fazer boas parcerias com você? 🔗",
+    "Vi aqui que você trabalha com {area}\n\nMe conta um pouco: que tipo de clientes geralmente são bons pra você? (seu perfil ideal de clientes)\n\nE quais profissionais parceiros você costuma ter boas conexões e parcerias? 🔗",
+    "Vi que sua atuação é com {area}\n\nPode me contar que tipo de cliente costuma ser bom pra você? (seu perfil ideal de cliente)\n\nE também com quais profissionais parceiros você costuma ter boas conexões e parcerias? 🔗",
+    "Vi que você atua com {area}\n\nMe conta: que tipo de cliente costuma ser bom pra você? (seu perfil ideal de cliente)\n\nE quais profissionais parceiros costumam fazer boas parcerias com você? 🔗",
+    "Vi que você trabalha na área de {area}\n\nPode me contar que tipo de clientes costumam ser bons pra você? (seu perfil ideal)\n\nE também quais profissionais parceiros costumam gerar boas conexões com você? 🔗",
+    "__CASO_ESPECIAL__ Para leads com área vaga tipo \"CEO\": usar \"Vi que você é {area} na {empresa}\" em vez de \"trabalha com {area}\" (ver caso Elizeu Costa, 06/08).",
+    "Percebi que você trabalha com {area}\n\nMe conta que tipo de clientes geralmente são bons pra você? (seu perfil ideal de clientes)\n\nE quais são os profissionais parceiros com quem você costuma fazer boas parcerias? 🔗",
+    "Vi que você trabalha com {area}\n\nMe conta que tipo de clientes costumam ser bons pra você? (seu perfil ideal de clientes)\n\nE quais profissionais parceiros você costuma ter boas conexões e parcerias? 🔗"
+  ]
+}
