@@ -77,4 +77,26 @@ function sendWhatsappImage({ number, filePath, caption }) {
   });
 }
 
-module.exports = { sendWhatsapp, sendWhatsappImage };
+// Envia documento (ex.: .docx/.pdf) via Evolution API (base64)
+function sendWhatsappDocument({ number, filePath, caption, mimetype }) {
+  const cleaned = String(number).replace(/\D/g, '');
+  if (!cleaned) return Promise.reject(new Error('Telefone inválido'));
+
+  const fileName = path.basename(filePath);
+  const ext      = path.extname(filePath).toLowerCase();
+  const mimes = {
+    '.docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+    '.pdf':  'application/pdf',
+  };
+
+  return evolutionPost(`/message/sendMedia/${INSTANCE}`, {
+    number:    cleaned,
+    mediatype: 'document',
+    mimetype:  mimetype || mimes[ext] || 'application/octet-stream',
+    caption:   caption ?? '',
+    media:     fs.readFileSync(filePath).toString('base64'),
+    fileName,
+  });
+}
+
+module.exports = { sendWhatsapp, sendWhatsappImage, sendWhatsappDocument };
