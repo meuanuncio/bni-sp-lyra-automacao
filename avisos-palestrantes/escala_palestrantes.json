@@ -1,263 +1,405 @@
 [
- {
-  "data": "14/10/2026",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Diego Feiten Rodrigues",
-   "Hiago Rufino"
-  ],
-  "obs": "Divulgado"
- },
- {
-  "data": "21/10/2026",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Beatriz Paslar",
-   "André Sales"
-  ],
-  "obs": "Divulgado"
- },
- {
-  "data": "28/10/2026",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Bruno Dantas",
-   "Vanessa Silva Nascimento Teodoro"
-  ],
-  "obs": "Divulgado"
- },
- {
-  "data": "04/11/2026",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Wellington Nascimento Gusmão",
-   "Juliana Yumi Sueyasu"
-  ],
-  "obs": "Divulgado"
- },
- {
-  "data": "11/11/2026",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Tatiana Meletti",
-   "Marianne Zasso"
-  ],
-  "obs": "Divulgado"
- },
- {
-  "data": "18/11/2026",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Taylor Rocha Miranda",
-   "Fabio Pereira de Lima"
-  ],
-  "obs": "Evento Especial (Divulgado)"
- },
- {
-  "data": "25/11/2026",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Emerson Camilo de Carvalho",
-   "Maurício Massanori Fudo"
-  ],
-  "obs": "1ª Palestra (Online)"
- },
- {
-  "data": "02/12/2026",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Dia do Convidado",
-   "Palestrante especial"
-  ],
-  "obs": null
- },
- {
-  "data": "09/12/2026",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Bruna Cícero Bitencourte",
-   "Alexandre Christian Souza da Costa"
-  ],
-  "obs": "1ª Palestra (Online)"
- },
- {
-  "data": "16/12/2026",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Renato Carlos Spedo",
-   "Renan Souza Silveira"
-  ],
-  "obs": null
- },
- {
-  "data": "23/12/2026",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "RECESSO DE FIM DE ANO",
-   "RECESSO DE FIM DE ANO"
-  ],
-  "obs": "Recesso"
- },
- {
-  "data": "30/12/2026",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "RECESSO DE FIM DE ANO",
-   "RECESSO DE FIM DE ANO"
-  ],
-  "obs": "Recesso | ⚠️ 5ª Quarta-Feira do Mês"
- },
- {
-  "data": "06/01/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Marcus Vinicius Nicolini Spaini",
-   "Gabriele Jaciuk"
-  ],
-  "obs": null
- },
- {
-  "data": "13/01/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Sueidh Moraes Diniz Valdivia",
-   "Sergio Kenji Yokoyama"
-  ],
-  "obs": "1ª Palestra (Online)"
- },
- {
-  "data": "20/01/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Dia do Convidado",
-   "Apresentação Especial: Esfera Construção & Imobiliário"
-  ],
-  "obs": "Dia do Convidado | Helder e Adauri adiados para 03/02"
- },
- {
-  "data": "27/01/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Luiz Davila",
-   "Miyako Kohata"
-  ],
-  "obs": "Membros Novos (1ª Palestra Online) | Jan/27"
- },
- {
-  "data": "03/02/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Helder Gouvêa",
-   "Adauri Carvalho"
-  ],
-  "obs": "Helder e Adauri adiados de 20/01 (Dia do Convidado)"
- },
- {
-  "data": "10/02/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Marcelo Couceiro",
-   "Marco Antonio Trentin"
-  ],
-  "obs": "Programado a partir de Jan/27"
- },
- {
-  "data": "17/02/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Ana Paula Santana Salzedas",
-   "Renato Bazzani Zanoni"
-  ],
-  "obs": null
- },
- {
-  "data": "24/02/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "João Francisco Raposo Soares",
-   "Anderson Itapetininga"
-  ],
-  "obs": null
- },
- {
-  "data": "03/03/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Mariana Porphirio Francisco Hampshire",
-   "Ronaldo Antonio Silva"
-  ],
-  "obs": null
- },
- {
-  "data": "10/03/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Denilson Moura",
-   "Fabiola Davoglio"
-  ],
-  "obs": null
- },
- {
-  "data": "17/03/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Dia do Convidado Focado",
-   "Apresentação Especial: Esfera Serviços para Empresas, RH & Desenvolvimento"
-  ],
-  "obs": "Dia do Convidado Focado | duplas seguintes adiadas uma presencial (cascata)"
- },
- {
-  "data": "24/03/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Elizabeth Matias",
-   "Davi Santos"
-  ],
-  "obs": null
- },
- {
-  "data": "31/03/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Marcelo da Silva Spinola",
-   "André Sales"
-  ],
-  "obs": "⚠️ 5ª Quarta-Feira do Mês"
- },
- {
-  "data": "07/04/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Cristiane Angelico Duarte",
-   "Ana Carolina Catalani Costa"
-  ],
-  "obs": "Adiados de 17/03 (Dia do Convidado Focado)"
- },
- {
-  "data": "14/04/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Beatriz Paslar",
-   "Juliana Yumi Sueyasu"
-  ],
-  "obs": null
- },
- {
-  "data": "21/04/2027",
-  "formato": "PRESENCIAL",
-  "palestrantes": [
-   "Danilo Giovani Galluzzi Rodriguez",
-   "Marcos Aurélio Santos"
-  ],
-  "obs": "Adiados de 07/04 (cascata)"
- },
- {
-  "data": "28/04/2027",
-  "formato": "ONLINE",
-  "palestrantes": [
-   "Wellington Nascimento Gusmão",
-   "Alexandre Christian Souza da Costa"
-  ],
-  "obs": null
- }
+  {
+    "data": "14/10/2026",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Diego Feiten Rodrigues",
+      "Hiago Rufino"
+    ],
+    "obs": "Divulgado"
+  },
+  {
+    "data": "21/10/2026",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Beatriz Paslar",
+      "André Sales"
+    ],
+    "obs": "Divulgado"
+  },
+  {
+    "data": "28/10/2026",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Bruno Dantas",
+      "Vanessa Silva Nascimento Teodoro"
+    ],
+    "obs": "Divulgado"
+  },
+  {
+    "data": "04/11/2026",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Wellington Nascimento Gusmão",
+      "Juliana Yumi Sueyasu"
+    ],
+    "obs": "Divulgado"
+  },
+  {
+    "data": "11/11/2026",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Tatiana Meletti",
+      "Marianne Zasso"
+    ],
+    "obs": "Divulgado"
+  },
+  {
+    "data": "18/11/2026",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Taylor Rocha Miranda",
+      "Fabio Pereira de Lima"
+    ],
+    "obs": "Evento Especial (Divulgado)"
+  },
+  {
+    "data": "25/11/2026",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Emerson Camilo de Carvalho",
+      "Maurício Massanori Fudo"
+    ],
+    "obs": "1ª Palestra (Online)"
+  },
+  {
+    "data": "02/12/2026",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Dia do Convidado",
+      "Palestrante especial"
+    ],
+    "obs": null
+  },
+  {
+    "data": "09/12/2026",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Bruna Cícero Bitencourte",
+      "Alexandre Christian Souza da Costa"
+    ],
+    "obs": "1ª Palestra (Online)"
+  },
+  {
+    "data": "16/12/2026",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Renato Carlos Spedo",
+      "Renan Souza Silveira"
+    ],
+    "obs": null
+  },
+  {
+    "data": "23/12/2026",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "RECESSO DE FIM DE ANO",
+      "RECESSO DE FIM DE ANO"
+    ],
+    "obs": "Recesso"
+  },
+  {
+    "data": "30/12/2026",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "RECESSO DE FIM DE ANO",
+      "RECESSO DE FIM DE ANO"
+    ],
+    "obs": "Recesso | ⚠️ 5ª Quarta-Feira do Mês"
+  },
+  {
+    "data": "06/01/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "RECESSO DE FIM DE ANO",
+      "RECESSO DE FIM DE ANO"
+    ],
+    "obs": null
+  },
+  {
+    "data": "13/01/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Sueidh Moraes Diniz Valdivia",
+      "Sergio Kenji Yokoyama"
+    ],
+    "obs": "1ª Palestra (Online)"
+  },
+  {
+    "data": "20/01/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Dia do Convidado",
+      "Apresentação Especial: Esfera Construção & Imobiliário"
+    ],
+    "obs": "Dia do Convidado | Helder e Adauri adiados para 03/02"
+  },
+  {
+    "data": "27/01/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Luiz Davila",
+      "Miyako Kohata"
+    ],
+    "obs": "Membros Novos (1ª Palestra Online) | Jan/27"
+  },
+  {
+    "data": "03/02/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Marcus Vinicius Nicolini Spaini",
+      "Gabriele Jaciuk"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "10/02/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Marco Antonio Trentin",
+      "João Francisco Raposo Soares"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "17/02/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Luciana Spinardi (Embaixadora)"
+    ],
+    "obs": "Dia exclusivo da Embaixadora (presencial, não reveza com membros)"
+  },
+  {
+    "data": "24/02/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Anderson Itapetininga",
+      "Denilson Moura"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "03/03/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Marco Aurélio de Lima Souza (Diretor Consultor)"
+    ],
+    "obs": "Dia exclusivo do Diretor Consultor (presencial, não reveza com membros)"
+  },
+  {
+    "data": "10/03/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Fabiola Davoglio",
+      "Elizabeth Matias"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "17/03/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Dia do Convidado Focado",
+      "Apresentação Especial: Esfera Serviços para Empresas, RH & Desenvolvimento"
+    ],
+    "obs": "Dia do Convidado Focado | duplas seguintes adiadas uma presencial (cascata)"
+  },
+  {
+    "data": "24/03/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Davi Santos",
+      "Marcelo da Silva Spinola"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "31/03/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "A DEFINIR (vaga aberta)",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Vagas abertas: reservadas p/ membros novos (1ª Palestra Online) ou decisão do grupo | 5ª Quarta-Feira do Mês"
+  },
+  {
+    "data": "07/04/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Ana Carolina Catalani Costa",
+      "Helder Gouvêa"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "14/04/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Beatriz Paslar",
+      "André Sales"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "21/04/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Adauri Carvalho",
+      "Ana Paula Santana Salzedas"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "28/04/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Juliana Yumi Sueyasu",
+      "Wellington Nascimento Gusmão"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "05/05/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Mariana Porphirio Francisco Hampshire",
+      "Renato Bazzani Zanoni"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "12/05/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Paula F. Gomes Querino",
+      "Inácio Strey"
+    ],
+    "obs": "Membros Novos (1ª Palestra Online)"
+  },
+  {
+    "data": "19/05/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Cristiane Angelico Duarte",
+      "Ronaldo Antonio Silva"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "26/05/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "Fabio Lima",
+      "Taylor Miranda"
+    ],
+    "obs": "Rodízio estendido em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "02/06/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Danilo Giovani Galluzzi Rodriguez",
+      "Ana Cathalanni"
+    ],
+    "obs": "Rodízio reorganizado em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "09/06/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "A DEFINIR (vaga aberta)",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Vaga aberta: nenhum membro elegível pelo formato/intervalo"
+  },
+  {
+    "data": "16/06/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Marcos Aurélio Santos",
+      "Gabriela Pontes"
+    ],
+    "obs": "Rodízio estendido em 03/12 (ordem pela última apresentação)"
+  },
+  {
+    "data": "23/06/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "A DEFINIR (vaga aberta)",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Vaga aberta: nenhum membro elegível pelo formato/intervalo"
+  },
+  {
+    "data": "30/06/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "A DEFINIR (vaga aberta)",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Vaga aberta: nenhum membro elegível pelo formato/intervalo"
+  },
+  {
+    "data": "07/07/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Diego Feiten Rodrigues",
+      "Bruno Dantas"
+    ],
+    "obs": "Presencial extra: quem apresentou online precisa de presencial (revezamento prevalece sobre intervalo)"
+  },
+  {
+    "data": "14/07/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "A DEFINIR (vaga aberta)",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Vaga aberta: nenhum membro elegível pelo formato/intervalo"
+  },
+  {
+    "data": "21/07/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Vanessa Silva Nascimento Teodoro",
+      "Marianne Zasso"
+    ],
+    "obs": "Presencial extra: quem apresentou online precisa de presencial (revezamento prevalece sobre intervalo)"
+  },
+  {
+    "data": "28/07/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "A DEFINIR (vaga aberta)",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Vaga aberta: nenhum membro elegível pelo formato/intervalo"
+  },
+  {
+    "data": "04/08/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Tatiana Meletti",
+      "Emerson Camilo de Carvalho"
+    ],
+    "obs": "Presencial extra: quem apresentou online precisa de presencial (revezamento prevalece sobre intervalo)"
+  },
+  {
+    "data": "11/08/2027",
+    "formato": "ONLINE",
+    "palestrantes": [
+      "A DEFINIR (vaga aberta)",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Vaga aberta: nenhum membro elegível pelo formato/intervalo"
+  },
+  {
+    "data": "18/08/2027",
+    "formato": "PRESENCIAL",
+    "palestrantes": [
+      "Maurício Massanori Fudo",
+      "A DEFINIR (vaga aberta)"
+    ],
+    "obs": "Presencial extra: quem apresentou online precisa de presencial (revezamento prevalece sobre intervalo)"
+  }
 ]
