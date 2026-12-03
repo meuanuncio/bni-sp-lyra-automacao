@@ -129,10 +129,10 @@
   "data": "20/01/2027",
   "formato": "PRESENCIAL",
   "palestrantes": [
-   "Helder Gouvêa",
-   "Adauri Carvalho"
+   "Dia do Convidado",
+   "Apresentação Especial: Esfera Construção & Imobiliário"
   ],
-  "obs": null
+  "obs": "Dia do Convidado | Helder e Adauri adiados para 03/02"
  },
  {
   "data": "27/01/2027",
@@ -147,17 +147,17 @@
   "data": "03/02/2027",
   "formato": "PRESENCIAL",
   "palestrantes": [
-   "Marco Antonio Trentin",
-   "Renato Bazzani Zanoni"
+   "Helder Gouvêa",
+   "Adauri Carvalho"
   ],
-  "obs": null
+  "obs": "Helder e Adauri adiados de 20/01 (Dia do Convidado)"
  },
  {
   "data": "10/02/2027",
   "formato": "ONLINE",
   "palestrantes": [
    "Marcelo Couceiro",
-   "A DEFINIR (vaga aberta)"
+   "Marco Antonio Trentin"
   ],
   "obs": "Programado a partir de Jan/27"
  },
@@ -166,7 +166,7 @@
   "formato": "PRESENCIAL",
   "palestrantes": [
    "Ana Paula Santana Salzedas",
-   "A DEFINIR (vaga aberta)"
+   "Renato Bazzani Zanoni"
   ],
   "obs": null
  },
@@ -201,10 +201,10 @@
   "data": "17/03/2027",
   "formato": "PRESENCIAL",
   "palestrantes": [
-   "Cristiane Angelico Duarte",
-   "Ana Carolina Catalani Costa"
+   "Dia do Convidado Focado",
+   "Apresentação Especial: Esfera Serviços para Empresas, RH & Desenvolvimento"
   ],
-  "obs": null
+  "obs": "Dia do Convidado Focado | duplas seguintes adiadas uma presencial (cascata)"
  },
  {
   "data": "24/03/2027",
@@ -228,10 +228,10 @@
   "data": "07/04/2027",
   "formato": "PRESENCIAL",
   "palestrantes": [
-   "Danilo Giovani Galluzzi Rodriguez",
-   "Marcos Aurélio Santos"
+   "Cristiane Angelico Duarte",
+   "Ana Carolina Catalani Costa"
   ],
-  "obs": null
+  "obs": "Adiados de 17/03 (Dia do Convidado Focado)"
  },
  {
   "data": "14/04/2027",
@@ -246,10 +246,10 @@
   "data": "21/04/2027",
   "formato": "PRESENCIAL",
   "palestrantes": [
-   "Gabriela Pontes",
-   "Diego Feiten Rodrigues"
+   "Danilo Giovani Galluzzi Rodriguez",
+   "Marcos Aurélio Santos"
   ],
-  "obs": null
+  "obs": "Adiados de 07/04 (cascata)"
  },
  {
   "data": "28/04/2027",
